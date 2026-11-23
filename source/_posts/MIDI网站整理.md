@@ -1,7 +1,7 @@
 ---
 title: MIDI网站整理
 date: 2026-08-28
-updated: 2026-08-29
+updated: 2026-11-23
 categories:
   - 整理
 tags:
@@ -16,36 +16,38 @@ tags:
 
 请善用科学上网。如遇死链，请善用 archive.org 与 Wayback Machine。
 
-排序方式大概为：从能直接找到 MIDI 的知名度较高的大站，到适合考古的冷门小众站点。建议查找顺序从上到下。
+排序方式大概为从能直接找到 MIDI 的知名度较高的大站，到适合考古的冷门小众站点。建议查找顺序从上到下。**加粗**的为部分重点。
 
 <!-- more -->
 
 # 综合数据库
 
-* [BitMidi](https://bitmidi.com/) 大型综合 MIDI 搜索、在线播放和下载站
-* [FreeMidi](https://freemidi.org/) 老牌综合 MIDI 数据库
-* [FreeMIDI Beta](https://beta.freemidi.org/) 有 Artists、TV Themes、Movies、Video Games、Composers、Requests 等分类
-* [MidiCities](https://www.midicities.com/) 综合 MIDI、MP3、乐谱下载站
-  * [GeoCities MIDI Archive](https://midicities.com/geocities)从旧 GeoCities 网页提取的 MIDI
+* [**BitMidi**](https://bitmidi.com/) 大型综合 MIDI 搜索、在线播放和下载站
+* [**FreeMidi**](https://freemidi.org/) 老牌综合 MIDI 数据库
+  * [FreeMIDI Beta](https://beta.freemidi.org/) 有 Artists、TV Themes、Movies、Video Games、Composers、Requests 等分类
+* [**MidiCities**](https://www.midicities.com/) 综合 MIDI、MP3、乐谱下载站
+  * [**GeoCities MIDI Archive**](https://midicities.com/geocities) 从旧 GeoCities 网页提取的 MIDI
 * [MIDI DB](https://www.mididb.com/) 流行音乐、影视、经典歌曲 MIDI
-* [MIDIShow](https://www.midishow.com/) 中文 MIDI 分享社区
+* [**MIDIShow**](https://www.midishow.com/) 中文 MIDI 分享社区
 * [MIDI云](https://www.midiclouds.com/) MIDI 音乐下载与分享
 * [Tuneonmusic MIDI Files](https://tuneonmusic.com/zh/midi-files/)
+* [**OpenScore Lieder Catalogue**](https://fourscoreandmore.org/openscore/lieder/)
+  * [OpenScore/Lieder](https://github.com/OpenScore/Lieder)
 
 # 乐谱分享网站
 
-* [MuseScore](https://musescore.com/)
-* [Flat](https://flat.io/)
+* [**MuseScore**](https://musescore.com/)
+* [**Flat**](https://flat.io/)
 * [Noteflight](https://www.noteflight.com/)
 * [8notes](https://www.8notes.com/)
 * [Score Exchange](https://www.scoreexchange.com/)
-* [钢琴谱网](https://www.gangqinpu.com/)
-* [弹琴吧](https://www.tan8.com/)
+* [**钢琴谱网**](https://www.gangqinpu.com/)
+* [**弹琴吧**](https://www.tan8.com/)
 
 # 动漫
 
-* [Ichigo's Sheet Music](https://ichigos.com/) Anime / Game Sheet Music.
-* [Ayato's Scooooore](https://ayato.sub.jp/) 以 Anime + Video Games 为主要内容，并直接发布 MIDI 和乐谱
+* [**Ichigo's Sheet Music**](https://ichigos.com/) Anime / Game Sheet Music.
+* [**Ayato's Scooooore**](https://ayato.sub.jp/) 以 Anime + Video Games 为主要内容，并直接发布 MIDI 和乐谱
 * [Wahan's MIDI ROOM](http://www.remus.dti.ne.jp/~wahan/) Escaflowne, Final Fantasy.
 * [ぺーの部屋](http://page.freett.com/infinia/top.htm) Urusei Yatsura, Love Hina.
 * [しいちゃん’s](http://cye-chan.hide.net/) Evangelion, Rayearth, FF, J-Pop.
@@ -59,8 +61,8 @@ tags:
 
 # 东方 / Vocaloid / Galgame / 同人
 
-* [Touhou MIDI Collection](https://gamebanana.com/projects/35179)
-* [Touhou MIDI Collection — GitHub](https://github.com/AyHa1810/touhou-midi-collection)
+* [**Touhou MIDI Collection**](https://gamebanana.com/projects/35179)
+  * [**Touhou MIDI Collection — GitHub**](https://github.com/AyHa1810/touhou-midi-collection)
 * [Touhou Gensouiri MIDI](http://touhougennsouiri.web.fc2.com/midifolder.html)
 * [Colophon MIDI置き場](http://colophon.web.fc2.com/midiokiba.html)
 * [Kimagure Nagareboshi MIDI](http://kimagurenagareboshi.web.fc2.com/midi.html)
@@ -77,9 +79,9 @@ tags:
 
 # 游戏专门站与 OST
 
-* [VGMusic](https://vgmusic.com/) 经典游戏 MIDI 巨库，目前页面列出 31,806 个文件，覆盖 Nintendo、Sega、Sony、PC 等大量平台
-* [Pixeltune](https://pixeltune.org/) 现代的 MIDI / VGM 在线播放器与归档，目前页面显示约 770,000 首
-* [NinSheetMusic](https://www.ninsheetmusic.org/) 任天堂游戏钢琴谱
+* [**VGMusic**](https://vgmusic.com/) 经典游戏 MIDI 巨库，目前页面列出 31,806 个文件，覆盖 Nintendo、Sega、Sony、PC 等大量平台
+* [**Pixeltune**](https://pixeltune.org/) 现代的 MIDI / VGM 在线播放器与归档，目前页面显示约 770,000 首
+* [**NinSheetMusic**](https://www.ninsheetmusic.org/) 任天堂游戏钢琴谱
 * [Chrono Series Database — MIDI](https://csd.varlew.net/ct/ctmidi) Chrono Trigger 等游戏专门 MIDI 页面
 * [Midishrine](https://midishrine.com/) 游戏 MIDI 资源站
 * [MIDI the Hylia](https://www.midihylia.com/) Zelda / 游戏 MIDI 相关老站线索
@@ -92,22 +94,23 @@ tags:
 
 # 古典 
 
-* [IMSLP](https://imslp.org/) 世界规模最大的古典乐谱档案之一
-* [Mutopia Project](https://www.mutopiaproject.org/) 目前页面列出 2,124 pieces，提供 PDF、MIDI、LilyPond，且大量内容为公版 / CC
-* [Mutopia Advanced Search](https://www.mutopiaproject.org/advsearch.html)
+* [**IMSLP**](https://imslp.org/) 世界规模最大的古典乐谱档案之一
+* [**Mutopia Project**](https://www.mutopiaproject.org/) 目前页面列出 2,124 pieces，提供 PDF、MIDI、LilyPond，且大量内容为公版 / CC
+  * [Mutopia Advanced Search](https://www.mutopiaproject.org/advsearch.html)
 * [Kunst der Fuge](https://kunstderfuge.com/) Bach / Fugue / Baroque MIDI 著名资源站
-* [piano-midi.de](http://www.piano-midi.de/) 经典 Classical Piano MIDI Page，原站状态较差，建议配合 Wayback
+* [**piano-midi.de**](http://www.piano-midi.de/) 经典 Classical Piano MIDI Page，原站状态较差，建议配合 Wayback
 * [bTd Classical MIDI Archive](https://www.dongrays.com/midi/archive/clas/) 老式 Classical MIDI Archive
 * [Musopen](https://musopen.org/) 古典乐谱 + 录音
 * [Werner Icking Music Archive](https://icking-music-archive.org/) LilyPond / PDF / 公版乐谱
 * [ChoralWiki / CPDL](https://www.cpdl.org/) 合唱谱、文艺复兴 / 巴洛克 / 宗教音乐
 * [OpenScore](https://openscore.cc/) 面向机器可读乐谱的数据项目
 * [Music Laboratory Data Library — Japanese Traditional](https://www.asahi-net.or.jp/~HB9T-KTD/music/English/Studio/Midi/Traditional/japan.html) 日本传统歌曲 MIDI，例如《さくら》《とおりゃんせ》《あおげば尊し》等
-* [MIDIの小部屋](https://www.asahi-net.or.jp/~sl9k-mtfj/mid.html) 个人 Classical MIDI 站
+* [**MIDIの小部屋**](https://www.asahi-net.or.jp/~sl9k-mtfj/mid.html) 个人 Classical MIDI 站
 
 # 音游
 
-* [uaaaaak的扒谱网盘](https://drive.google.com/drive/folders/1x2aH__h6xjKD2ucP3eupNFqUeQRgq0K4)
+* [**uaaaaak的扒谱网盘**](https://drive.google.com/drive/folders/1x2aH__h6xjKD2ucP3eupNFqUeQRgq0K4)
+* [**笔者的扒谱网盘**](https://drive.google.com/drive/folders/1nfYfyAl6tWZZNmpSj2MuK1CjKiEr5v4n)
 
 # 乐谱自制站与扒谱站
 
@@ -117,7 +120,7 @@ tags:
 * [しるログ — MIDIの部屋](https://suirulog.sakura.ne.jp/midi.html) 个人耳扒、SC-88，包含 2014～2015 年大量作品
   * [しるログ — 站点首页](https://suirulog.sakura.ne.jp/) 网站的历史更新记录能一直追到 2014 年，MIDI 区不断追加
   * [しるログ旧地址](https://suiruo.chottu.net/midi.html) 旧服务器遗留版本
-* [N.TONOSAKI's Personal Station](https://www.asahi-net.or.jp/~FV6N-TNSK/) 1996/11/19 开站，有 My Private Works of MIDI、SC-88 等内容【已关站】
+* [**N.TONOSAKI's Personal Station**](https://www.asahi-net.or.jp/~FV6N-TNSK/) 1996/11/19 开站，有 My Private Works of MIDI、SC-88 等内容【已关站】
 
 # 民歌歌谣
 
@@ -155,9 +158,9 @@ tags:
 
 较为重要，考古探索价值很大。
 
-* [NotAnAesthete's Portal of MIDIs](https://onlinesequencer.net/forum/thread-1334.html) 按 Touhou / VGM+Anime / Vocaloid / Classical / Undertale 等类别区分【见最后】
-* [ゲーム音楽MIDIサイト一覧](https://dir.3rd-in.co.jp/directory/182186/178503/197262/184283) 保存了几十个游戏 MIDI 个人站【见最后】
-* [原曲重視MIDIデータウェブリング](http://www.asuka.net/~jm/gmidi/ring/) 面向“原曲重视”MIDI 网站的 WebRing 老目录明确记录其作为 MIDI 站点互链入口
+* [**NotAnAesthete's Portal of MIDIs**](https://onlinesequencer.net/forum/thread-1334.html) 按 Touhou / VGM+Anime / Vocaloid / Classical / Undertale 等类别区分【见最后】
+* [**ゲーム音楽MIDIサイト一覧**](https://dir.3rd-in.co.jp/directory/182186/178503/197262/184283) 保存了几十个游戏 MIDI 个人站【见最后】
+* [**原曲重視MIDIデータウェブリング**](http://www.asuka.net/~jm/gmidi/ring/) 面向“原曲重视”MIDI 网站的 WebRing 老目录明确记录其作为 MIDI 站点互链入口
 * [リンク～MIDI自作系その1(ゆいNET)](https://www7.big.or.jp/~sosan/link/link-yui.html) 保存了昔日「ゆいNET」这一日本大型 MIDI 网络中的作者链
 * [kaichi のブックマーク](https://www.trs.css.i.nagoya-u.ac.jp/person/kaichi/bookmark.htm) 个人收藏中保存了大量老 MIDI / Anime / Game 网站名称
 * [Ryu's MIDI Link](https://www2s.biglobe.ne.jp/~ryu-midi/html/link.html) 另一个非常典型的日本老 MIDI 互链页
@@ -183,7 +186,7 @@ tags:
 
 * [TMIDI Player](https://www.fmp.jp/~tedi/) 日本老 MIDI 社区常见的高级播放器，支持 MID / RCP / G36 / WRD 等
 * [S-YXG50](https://www.yamaha.co.jp/npc/softynth/) Yamaha XG 软件音源
-* [GXSCC](https://www.geocities.jp/gashisoft/) 将 MIDI 播放成类似 MSX SCC 音色的经典工具MSX 社区记录了 GXSCC 2002 年左右的版本([MSX资源中心][36])
+* [GXSCC](https://www.geocities.jp/gashisoft/) 将 MIDI 播放成类似 MSX SCC 音色的经典工具
 * [MIDI.org — Standard MIDI Files](https://midi.org/standard-midi-files)
 * [Music Laboratory](https://www.asahi-net.or.jp/~HB9T-KTD/music/) 大量日本个人 MIDI / DTM 资料
 
@@ -243,7 +246,7 @@ tags:
 
 # NotAnAesthete's Portal of MIDIs
 
-[NotAnAesthete's Portal of MIDIs](https://onlinesequencer.net/forum/thread-1334.html)
+[**NotAnAesthete's Portal of MIDIs**](https://onlinesequencer.net/forum/thread-1334.html)
 
 * [Touhou Gensouiri](http://touhougennsouiri.web.fc2.com/midifolder.html)
 * [average_34measure](http://www.geocities.jp/average_34measure/music.html)
@@ -429,37 +432,3 @@ WebArchive 用目录型搜索引擎，整理并做了一定的翻译。
 * [ChoralSynth](https://github.com/MTG/ChoralSynth) 合唱音频与符号音乐数据集；另有 [Zenodo 页面](https://zenodo.org/records/10137596)。
 * [DEAM Emotional Music Dataset](https://cvml.unige.ch/databases/DEAM/) 带情绪标注的音乐数据集；另有 [Kaggle 镜像](https://www.kaggle.com/datasets/imsparsh/deam-mediaeval-dataset-emotional-analysis-in-music)。
 * [Million Song Dataset](https://millionsongdataset.com/pages/getting-dataset/) 大规模音频特征与元数据数据集，参见 [项目主页](https://millionsongdataset.com/)。
-
-# 收藏夹省流
-
-* [MidiCities](https://www.midicities.com/)
-* [GeoCities Midi Archive](https://midicities.com/geocities)
-* [BitMidi](https://bitmidi.com/)
-* [FreeMIDI](https://beta.freemidi.org/)
-* [VGMusic](https://vgmusic.com/)
-* [Pixeltune](https://pixeltune.org/)
-* [NinSheetMusic](https://www.ninsheetmusic.org/)
-* [Ichigo's Sheet Music](https://ichigos.com/)
-* [Ayato Scooooore](https://ayato.sub.jp/)
-* [MIDIShow](https://www.midishow.com/)
-* [MIDI云](https://www.midiclouds.com/)
-* [IMSLP](https://imslp.org/)
-* [Mutopia](https://www.mutopiaproject.org/)
-* [Kunst der Fuge](https://kunstderfuge.com/)
-* [piano-midi.de](http://www.piano-midi.de/)
-* [MIDIの小部屋](https://www.asahi-net.or.jp/~sl9k-mtfj/mid.html)
-* [N.TONOSAKI](https://www.asahi-net.or.jp/~FV6N-TNSK/)
-* [MIDI DRIVE](http://www.echigo.ne.jp/~nibe/)
-* [黒幕亭劇場](http://www.geocities.co.jp/Playtown-Queen/4463/)
-* [Torotto Midi's Station](http://www.geocities.co.jp/Playtown-Spade/9395/)
-* [MIDI Maker](http://www.sun-net.ne.jp/~r-siira/)
-* [Wave of Sound](http://park.zero.ad.jp/makus/)
-* [Hirotaka's Homepage](http://ha4.seikyou.ne.jp/home/Hirotaka.Tsuji/)
-* [Higuchi's Room](http://www2b.biglobe.ne.jp/~mbx/)
-* [CMD PLAY](http://www.remus.dti.ne.jp/~aerts/)
-* [夜な夜なMelody](http://www2s.biglobe.ne.jp/~yonayona/)
-* [原曲重視MIDIデータウェブリング](http://www.asuka.net/~jm/gmidi/ring/)
-* [ゲーム音楽MIDIサイト一覧](https://dir.3rd-in.co.jp/directory/182186/178503/197262/184283)
-* [ゆいNET MIDI Links](https://www7.big.or.jp/~sosan/link/link-yui.html)
-* [MIDI Portal](https://onlinesequencer.net/forum/thread-1334.html)
-* [Wayback Machine](https://web.archive.org/)
