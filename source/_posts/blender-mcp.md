@@ -1,20 +1,17 @@
 ---
 title: 手动给 Codex APP 安装 Blender MCP
-date: 2026-12-6
-updated: 2026-12-6
+date: 2026-12-06
+updated: 2026-12-07
 categories:
-  - 教程
+  - 折腾
 tags:
   - 建模
   - Blender
   - MCP
   - Agent
-mathjax: true
 ---
 
-[ahujasid/mcp-for-blender: Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.](https://github.com/ahujasid/mcp-for-blender)
-
-不使用 `uv`。
+使用 [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender)，在不使用 `uv` 的条件下给 Codex APP 安装 Blender MCP。
 
 # Codex APP
 
