@@ -1,7 +1,7 @@
 ---
 title: 使用LLM创作音乐
 date: 2026-11-14
-updated: 2026-11-14
+updated: 2026-12-18
 categories:
   - 笔记
   - 教程
@@ -19,7 +19,7 @@ tags:
 
 # 程序化写作
 
-一切的基础：[Tone.js](https://tonejs.github.io/)
+[Tone.js](https://tonejs.github.io/)
 
 [Janjs/music-as-code](https://github.com/Janjs/music-as-code)
 
@@ -38,6 +38,7 @@ tags:
 前沿 LLM 因框架的变化而表现出的编程能力变化并不大，如在 Codex, Claude Code, Pi 等框架下都能够很好的完成编程与通用任务。[HarnessTax](https://arena.ai/blog/coding-agents-harness-tax) 比较了七个模型在 Claude Code, Codex CLI 和 Pi 上的表现，在两个编程评测集上，其得出了框架的选择对模型的成功率影响并不大的结论，但同一模型取得相近成功率的成本最多可相差约五倍。
 
 > 事实上，存在一些公认调教比较差的框架如 Antigravity，但大多数流行的框架都能够让模型很好地完成编程任务。
+> **更新**：好吧，谷歌最近也追上来了，Antigravity 事实上也并不差，还有 swarm 功能。使用 Gemini 系列模型直接在 Antigravity 中使用即可
 
 另一项研究 [Pairing Matters: Performance, Failures, and Efficiency in Lightweight Coding Agents](https://arxiv.org/abs/2610.32131) 则针对轻量模型，观察到了更大的成功率差距。因此可以认为，前沿 LLM 的各项能力能力已经泛化至模型中，与框架是“弱耦合”的。
 
@@ -121,7 +122,7 @@ tmd --install-skills
 
 把上面讨论的程序化写作和乐谱写作都包含进去了。乐谱写作通过 ABC 记谱法，可以渲染成五线谱；程序化写作使用 Strudel。
 
-## 讨论
+## 一些讨论
 
 TMDLang 和 LilyPond 格式看起来很好对吧！问题在于，这俩很小众，没多少人用，LLM 现在语料也不足，每次看都得现学一下规则；不像 ABC 记谱法一样已经内置在 AI 的心中了。这个学习成本也有可能会影响一些 AI 对音乐本身的创作。而且 TMDLang 的优势之一，LilyPond 也能用变量拆分乐段、复用动机和移调。
 
@@ -162,51 +163,20 @@ TMDLang 和 LilyPond 格式看起来很好对吧！问题在于，这俩很小�
 
 ## AI 原生 DAW
 
-一个尝试：[CompilationFail/open_compose: Music Composing Assistant, in progress.](https://github.com/CompilationFail/open_compose)。
+一个尝试：[verithia/opencompose](https://github.com/verithia/opencompose)
 
-引用一段 README 如下。
+同时是 DAW、对音乐项目的文字语法格式、音频渲染器。还没测试是否好用。
 
-> A universal music description language that bridges AI generation, human editing, and audio engines — enabling a multimodal model to generate structured, editable music projects instead of opaque audio.
+## REAPER
 
-1. **A DSL** (`.ocp` files) — a human-readable, engine-agnostic music notation format covering notes, instruments, arrangement, mixing, and effects
-2. **A multimodal AI model** — a transformer that understands and generates across audio, DSL, and natural language
-3. **A rendering pipeline** — pluggable audio engines (FluidSynth, TiMidity++, Surge XT) that turn DSL into sound
+笔者在前面已经提到过，最适合 LLM 输出的格式一定是纯文本。为了避免 LLM 重复造 Python 轮子，因此可以使用 REAPER + Vital 合成器的方式来进行编曲混曲和音乐创作。
 
-```mermaid
-flowchart TD
-    MT["Multimodal Transformer<br/>(CSA/HCA compressed attention)<br/><br/>Audio ↔ DSL ↔ Text<br/>(6 transformations)"]
-    ME["Mel Encoder<br/>(19M, CNN conformer)"]
-    DT["DSL Tokenizer<br/>(8192 v)"]
-    MT --> ME
-    MT --> DT
-```
+REAPER 作为使用纯文本作为文件存储格式的 DAW，尽管生态略逊于 FL Studio，但纯文本格式易于 LLM 进行书写与修改。[Vital - Spectral Warping Wavetable Synth](https://vital.audio/) 是一个合成器，同样采用纯文本的方式。
 
-The model learns bidirectional mappings between all three modalities:
+使用 GPT 6.3 Astra 或 Gemini 4 Neon / Carbon 等有原生音频模态的 LLM，给 LLM 一定的音源和采样，让 LLM 自己搓效果器即可做到全自动编曲混曲。也是同样的道理，如果想还原一首歌中的某个效果，甚至扒整首歌的带，只需要把一首歌喂给 LLM，让其往 DAW 里直接塞！出来的效果确实也很不错。
 
-| # | Direction | What it enables |
-|---|-----------|----------------|
-| 1 | Audio → DSL | Transcribe music from audio to editable notation |
-| 2 | DSL → Audio | Render/preview a composition (with engine selection) |
-| 3 | Audio → Text | Describe what music sounds like |
-| 4 | Text → Audio | Generate audio from description |
-| 5 | DSL → Text | Explain an arrangement, critique a mix |
-| 6 | Text → DSL | "Write a jazz piano ballad in Bb major" → full project |
+## Septabee
 
-Plus specialized tasks:
-- **Mixing knowledge**: audio + stripped DSL → full DSL with production decisions
-- **Arrangement**: progressive instrument builds with explanations
+下载链接：[septabee](https://septabee.nekoweb.org/)
 
-对钢琴，有
-- **Pattern/Clip model**: Patterns own instrument + notes + hits. Tracks layer clips at timeline positions. Same pattern can appear on multiple tracks at different times.
-- **Notes**: Scientific pitch (C4, F#5, Bb3), all durations (w, h, q, 8th, 16th, 32nd, 64th), dynamics (ppp→fff), chords via `@beat` notation
-- **Tuplets**: Classic triplet `qt`, arbitrary `q5:4` (5:4), `q7:8` (7:8)
-- **Multi-note ties**: `C4 q~h~q` chains across multiple durations
-- **Velocity**: Numeric `v=95` overrides dynamics for precise velocity control
-- **Grace notes**: `@grace` prefix for ornamental notes
-- **Lyrics/text**: `text="La la la"` per-note annotations
-- **Articulations**: 31 types — legato, staccato, pizzicato, tremolo, palm mute, ghost note, sforzando, etc.
-- **Expression**: dynamic curves, vibrato, pitch bend, brightness, pressure (MPE)
-
-## FL Studio / REAPER MCP
-
-未知领域……
+听说也很能贴合 LLM 的文字属性。笔者没研究过，但可以看看介绍视频：[一个新的免费DAW：Septabee](https://www.bilibili.com/video/BV1j8ynzJEDt/)。
